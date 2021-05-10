@@ -1,7 +1,7 @@
 # Wiki for [ubitlogger.com](https://no.ubitlogger.com/)
 Ubitlogger er et nettbasert program som gjør det enkelt å vise og laste ned sensordata fra en micro:bit. Det som skiller ubitlogger fra for eksempel visningen man kan få frem i makecode, er at man gjør overføringen trådløs. Numerisk sensordata kan fremstilles både grafisk, og ved å laste det ned som csv-fil som kan importeres i for eksempel regneark. 
 
-Det anbefales at du prøver ut veiledningen (link til veiledning) først for å lære hvordan man setter opp og bruker ubitlogger. 
+Det anbefales at du prøver ut [veiledningen](Veiledning) først for å lære hvordan man setter opp og bruker ubitlogger. 
 
 Ubitlogger er utviklet av Amund Askeland (NTNU) i forbindelse med utviklings- og forskningsprosjektet [KreTek](https://www.ntnu.no/skolelab/kretek) (Kreativ teknologi og samskaping på ungdomstrinnet). Å vise sensorverdier på skjermen på micro:bit’en blir raskt tungvint og lite oversiktlig. Ubitlogger bruker trådløs overføring til å vise sensor-dataene i sanntid på datamaskinen. Dette forenkler all utforskning av sensorer, da det er nødvendig å utforske sensorens verdispenn og hvordan sensoren blir påvirket av ytre påvirkning.
  
